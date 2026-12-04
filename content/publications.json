@@ -1,14 +1,14 @@
 {
   "_meta": {
-    "synced_at": "2026-11-25T07:02:12+00:00",
+    "synced_at": "2026-12-04T12:59:13+00:00",
     "sources": [
       "inspirehep",
       "orcid",
       "arxiv"
     ],
     "counts": {
-      "inspirehep": 330,
-      "arxiv": 85,
+      "inspirehep": 331,
+      "arxiv": 86,
       "orcid": 94,
       "manual": 0,
       "deduped": 41
@@ -24,6 +24,46 @@
     ]
   },
   "publications": [
+    {
+      "id": "2612.04493",
+      "authors": [
+        "Ballesteros, Romina",
+        "Lescano, Eric",
+        "Mirón-Granese, Nahuel",
+        "Patiño-López, Sergio"
+      ],
+      "title": "NS-NS string cosmology under the Carrollian limit",
+      "journal": "Preprint",
+      "year": 2026,
+      "topic_tags": [],
+      "source": "inspirehep",
+      "arxiv": "2612.04493",
+      "abstract": "We study homogeneous cosmologies of the Carrollian limit of the NS--NS sector of supergravity coupled to matter. On a Bianchi I ansatz the limit acts as a constant rescaling of the lapse, compensated by a shift of the dilaton, and the reduced gravity--dilaton--two-form action coincides with the $O(9,9)$-invariant minisuperspace action of relativistic string cosmology. We derive the equations for the lapse, the spatial metric, the dilaton and the spatial two-form inherited from the Kalb--Ramond sector; a time-dependent two-form requires anisotropic expansion or anisotropic stresses, and the isotropic limit gives the Friedmann--Lemaître--Robertson--Walker system. Matter enters through its responses to the clock fields and to the degenerate spatial metric, of which the field equations probe only constrained combinations. For the Carrollian limit of a relativistic perfect fluid with timelike velocity, with energy density and pressure taken of the same order as in the small speed of light expansion, the energy density is carried by the clock response and the pressure by the response to the spatial metric; these responses can be written equivalently in terms of upper- or lower-index sources. The homogeneous system then maps onto relativistic string cosmology through an explicit dictionary and closes once the equation of state and the dilaton charge are specified."
+    },
+    {
+      "id": "2611.38546",
+      "arxiv": "2611.38546",
+      "authors": [
+        "Santiago Casas",
+        "Sefa Pamuk",
+        "V. M. Sabarish",
+        "Ziad Sakr",
+        "Domenico Sapone",
+        "Matías Leizerovich",
+        "Noemi Frusciante",
+        "Francesco Pace",
+        "Emilio Bellini",
+        "Kazuya Koyama",
+        "Stefano Camera",
+        "Marco Raveri"
+      ],
+      "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX",
+      "journal": "Preprint",
+      "year": 2026,
+      "topic_tags": [],
+      "source": "arxiv",
+      "abstract": "cosmicjellyfish is a Python package for Fisher-matrix and Monte Carlo forecasts of cosmological surveys. It is the current version of cosmicfishpie, the Python successor of the CosmicFish code, and has been used in about ten publications since the Euclid forecast-validation programme. It computes the observables of photometric galaxy clustering and weak lensing, spectroscopic galaxy clustering, 21cm intensity mapping and the cosmic microwave background, and returns the expected parameter constraints either as a Fisher matrix or as a posterior obtained by nested sampling with Nautilus, both from a single configuration, so that going beyond the Gaussian approximation for a forecast, is only a matter of computing time. Theory predictions are supplied interchangeably by CAMB, CLASS, symbolic emulators, or jax-cosmo; derivatives come from four finite-difference schemes or from automatic differentiation with JAX. Both routes are validated against each other and against the reference MontePython Euclid likelihoods, and a public dashboard compares CAMB and CLASS forecasts for 25 validation cases. The survey specifications, solver settings, source revisions and chains behind every number quoted here are released following the FAIR principles (findable, accessible, interoperable and reusable). The change of name from cosmicfishpie to cosmicjellyfish was motivated by the transition to JAX and the availability of Monte Carlo methods."
+    },
     {
       "id": "2611.30487",
       "authors": [
