@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "synced_at": "2026-12-04T12:59:13+00:00",
+    "synced_at": "2026-12-08T09:53:04+00:00",
     "sources": [
       "inspirehep",
       "orcid",
@@ -266,12 +266,13 @@
         "Calzetta, Esteban"
       ],
       "title": "Quantum Field Approach to Relativistic Turbulence",
-      "journal": "Preprint",
+      "journal": "Entropy 28 (2026) 1269",
       "year": 2026,
       "topic_tags": [],
       "source": "inspirehep",
+      "doi": "10.3390/e28111269",
       "arxiv": "2605.25329",
-      "abstract": "The goal of this work is to apply quantum field theory methods to a typical relativistic hydrodynamic model. We shall take as representative model an Israel-Stewart framework, where the energy-momentum conservation laws for a conformal invariant fluid are supplemented by a Cattaneo-Maxwell equation for its viscous energy-momentum tensor. In these models the viscous energy-momentum tensor relaxes to its Landau-Lifshitz value on a finite time scale. We assume the parameters of the model depend on the speed of light $c$ in such a way that as $c\\to\\infty$ the fluid becomes an incompressible fluid obeying the Navier-Stokes equations. We show that because the relativistic model must be hyperbolic, each mode behaves as an overdamped oscillator with two decay constants, one of which diverges as $c\\to\\infty$. Thus for finite $c$ there are two basic patterns, one which contains only slowly decaying modes, and reproduces Kolmogorov turbulence when $c\\to\\infty$, and another made of fast decaying modes only. Each flow pattern is associated to definite relations among the velocity and viscous energy tensor correlators."
+      "abstract": "The goal of this work is to apply quantum field theory methods to a typical relativistic hydrodynamic model. We shall take as a representative model the Israel-Stewart framework, where the energy-momentum conservation laws for a conformally invariant fluid are supplemented by the Cattaneo-Maxwell equation for its viscous energy-momentum tensor. In these models, the viscous energy-momentum tensor relaxes to the Landau-Lifshitz value on a finite time scale. We assume the parameters of the model depend on the speed of light c in such a way that, as , the fluid becomes an incompressible fluid obeying the Navier-Stokes equations. We show that, because the relativistic model must be hyperbolic, each mode behaves as an overdamped oscillator with two decay constants, one of which diverges as . Thus, for finite c, there are two basic patterns, one which contains only slowly decaying modes and reproduces Kolmogorov turbulence when , and another made of fast-decaying modes only. Each flow pattern is associated with definite relations among the velocity and viscous energy tensor correlators."
     },
     {
       "id": "2604.26092",
