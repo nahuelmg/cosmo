@@ -1,13 +1,13 @@
 {
   "_meta": {
-    "synced_at": "2026-12-08T09:53:04+00:00",
+    "synced_at": "2026-12-24T04:55:26+00:00",
     "sources": [
       "inspirehep",
       "orcid",
       "arxiv"
     ],
     "counts": {
-      "inspirehep": 331,
+      "inspirehep": 332,
       "arxiv": 86,
       "orcid": 94,
       "manual": 0,
@@ -24,6 +24,24 @@
     ]
   },
   "publications": [
+    {
+      "id": "2612.35891",
+      "authors": [
+        "Barbosa, P.B.",
+        "Boero, E.",
+        "Landau, S.",
+        "Mart\\'ınez-Pedreño, A.",
+        "Martins, C.J.A.P.",
+        "Murphy, M.T."
+      ],
+      "title": "Galactic constraints on dark matter forces",
+      "journal": "Preprint",
+      "year": 2026,
+      "topic_tags": [],
+      "source": "inspirehep",
+      "arxiv": "2612.35891",
+      "abstract": "Astrophysical tests of the stability of nature's dimensionless fundamental couplings, such as the fine-structure constant, $α$, and the proton-to-electron mass ratio, $μ$, are among the most sensitive tests of our standard particle cosmology paradigm, and of possible extensions thereof. Here we rely on measurements of both couplings within our Galaxy to provide constraints on long range fifth forces which mainly couple to dark matter. We find that if only $α$ data is used the current astrophysical constraints on the model's parameters are much weaker than local laboratory constraints, while if $μ$ data is also used (under additional assumptions) the astrophysical constraints are significantly improved and become comparable to the laboratory ones. We also show how these constraints depend on the assumed dark matter profile,"
+    },
     {
       "id": "2612.04493",
       "authors": [
