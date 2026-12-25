@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "synced_at": "2026-12-24T04:55:26+00:00",
+    "synced_at": "2026-12-25T04:42:00+00:00",
     "sources": [
       "inspirehep",
       "orcid",
@@ -9,7 +9,7 @@
     "counts": {
       "inspirehep": 332,
       "arxiv": 86,
-      "orcid": 94,
+      "orcid": 95,
       "manual": 0,
       "deduped": 41
     },
@@ -606,6 +606,21 @@
       "source": "inspirehep",
       "doi": "10.3389/fspas.2025.1659952",
       "abstract": "$\\mathbf{Introduction}$: QUBIC (the Q & U Bolometric Interferometer for Cosmology) is an international ground-based experiment designed to observe the polarization of the cosmic microwave background. It has been installed at a high-altitude site in Alto Chorrillos, Argentina (4,869 m above sea level). At this altitude, the cosmic ray flux is high, thus requiring an advanced algorithm for their detection and removal from raw data. Cosmic rays can leave two types of traces in the data: above and below the noise level. This article describes an algorithm for detecting the above-noise traces. $\\mathbf{Methods}$: An algorithm was developed for detecting cosmic ray events in the time-ordered data (TOD) of transition-edge sensor detectors (TES bolometers). Raw signals were pre-processed to obtain de-noised data. Events were searched by applying a threshold to isolate segments showing a rapid increase and subsequent exponential decay. The final goal is to fit each segment to extract the time scale of the candidate and verify the fit quality statistically. $\\mathbf{Results}$: The cosmic ray detection algorithm was applied to datasets acquired in Salta (Argentina) in 2022, during a testing campaign. So far, no candidates have been found after exploring different thresholds for initiating the cosmic ray search, along with various combinations of minimum points required for the sudden increase and exponential decay expected in the signal. $\\mathbf{Discussion}$: We select only high signal-to-noise regions to find the most energetic cosmic ray candidates matching the filters proposed in the method. The null result is not surprising since, for the energy range of cosmic muons of interest here (approximately [1,100] Gev), the expected energy deposited in our very thin bolometer membranes is small and produces a small signal with respect to the measured noise. However, this methodology could be applied to future longer campaigns to estimate, from the largest (and rare) cosmic ray energy depositions, the TES time constants."
+    },
+    {
+      "id": "10.1103/7j97-ttdd",
+      "authors": [
+        "Martín G. Richarte",
+        "Luiz Filipe Guimarães",
+        "Susana J. Landau",
+        "Matías Leizerovich"
+      ],
+      "title": "Energy exchange confined to the perturbations: The frozen dark sector confronted with Planck, DESI, supernovae and cosmic shear",
+      "journal": "Physical Review D",
+      "year": 2026,
+      "source": "orcid",
+      "topic_tags": [],
+      "doi": "10.1103/7j97-ttdd"
     },
     {
       "id": "10.1051/0004-6361/202555861",
