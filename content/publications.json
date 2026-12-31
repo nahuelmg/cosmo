@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "synced_at": "2026-12-25T04:42:00+00:00",
+    "synced_at": "2026-12-31T05:02:30+00:00",
     "sources": [
       "inspirehep",
       "orcid",
@@ -11,7 +11,7 @@
       "arxiv": 86,
       "orcid": 95,
       "manual": 0,
-      "deduped": 41
+      "deduped": 42
     },
     "warnings": [
       "arXiv ORCID not registered: 0000-0002-3083-3420",
@@ -99,18 +99,19 @@
     {
       "id": "2611.14556",
       "authors": [
-        "Richarte, M.G.",
-        "Guimarães, L.F.",
-        "Landau, S.J.",
-        "Leizerovich, M."
+        "Richarte, Martín G.",
+        "Guimarães, Luiz Filipe",
+        "Landau, Susana J.",
+        "Leizerovich, Matías"
       ],
-      "title": "Energy exchange confined to the perturbations: the frozen dark sector confronted with Planck, DESI, supernovae and cosmic shear",
-      "journal": "Preprint",
+      "title": "Energy exchange confined to the perturbations: The frozen dark sector confronted with Planck, DESI, supernovae and cosmic shear",
+      "journal": "Phys.Rev.D 114 (2026) 123554",
       "year": 2026,
       "topic_tags": [],
       "source": "inspirehep",
+      "doi": "10.1103/7j97-ttdd",
       "arxiv": "2611.14556",
-      "abstract": "We present cosmological constraints on the frozen model, in which dark matter and dark energy exchange energy only at the level of the perturbations. The expansion history is that of flat $Λ$CDM, while on sub-horizon scales a dimensionless coupling $Σ$ enhances ($Σ<0$) or suppresses ($Σ>0$) the growth of the dark-matter density contrast. We use Planck 2018 CMB and lensing data, DESI DR2 baryon acoustic oscillations (BAO), the DES five-year supernovae (Dovekie recalibration), and the KiDS-Legacy and DES Year 3 cosmic-shear amplitudes, corrected for the model's growth. Planck alone gives $Σ=-0.22\\pm0.11$, a preference driven by the lensing smoothing of the acoustic peaks and the low large-scale temperature power. Since BAO and supernovae do not constrain $Σ$, the coupling acts only through the Planck posterior, lowering the Planck--DESI tension from $1.9σ$ to $1.0$--$1.5σ$, and that between Planck plus supernovae and DESI from $2.4$--$2.5σ$ to $1.7$--$2.1σ$. Combining Planck, DESI and supernovae we find $Σ=-0.24\\pm0.09$ and $\\ln B=1.5$ relative to $Λ$CDM, a preference that vanishes when the strongest-coupling region is excluded. The enhanced growth, however, raises the Planck--shear tension from $1.9σ$ to $2.5$--$2.7σ$. With shear included, $Σ=0.01\\pm0.08$ and $S_8=0.808\\pm0.025$, while $\\ln B=-1.3$ favors $Λ$CDM. $H_0$ and the age of the Universe agree with $Λ$CDM for every data combination, and the SH0ES discrepancy remains at $4.4σ$. Without shear, the favored coupling predicts half the $Λ$CDM integrated Sachs--Wolfe amplitude at $z=0.5$ and an enhanced shear signal in the lowest tomographic bins. These signatures and the redshift distribution of cluster counts test the coupling independently of the amplitude of the fluctuations."
+      "abstract": "We present cosmological constraints on the frozen model, in which dark matter and dark energy exchange energy only at the level of the perturbations. The expansion history is that of flat <math display=\"inline\"><mi mathvariant=\"normal\">Λ</mi></math> cold dark matter (CDM), while on subhorizon scales, a dimensionless coupling <math display=\"inline\"><mi mathvariant=\"normal\">Σ</mi></math> enhances (<math display=\"inline\"><mi mathvariant=\"normal\">Σ</mi><mo>&lt;</mo><mn>0</mn></math>) or suppresses (<math display=\"inline\"><mi mathvariant=\"normal\">Σ</mi><mo>&gt;</mo><mn>0</mn></math>) the growth of the dark-matter density contrast. We use Planck 2018 and Public Release 4 (PR4) cosmic microwave background and lensing data, Dark Energy Spectroscopic Instrument (DESI) Data Release 2 (DR2) baryon acoustic oscillations (BAO), the Dark Energy Survey (DES) five-year supernovae (Dovekie recalibration), and the Kilo-Degree Survey and DES Year 6 cosmic-shear amplitudes, corrected for the model’s growth. Planck 2018 alone gives <math display=\"inline\"><mi mathvariant=\"normal\">Σ</mi><mo>=</mo><mo>-</mo><mn>0.22</mn><mo>±</mo><mn>0.11</mn></math>, a preference driven by the lensing smoothing of the acoustic peaks and the low large-scale temperature power. Since BAO and supernovae do not constrain <math display=\"inline\"><mi mathvariant=\"normal\">Σ</mi></math>, the coupling acts only through the Planck posterior, lowering the Planck-DESI tension from <math display=\"inline\"><mn>1.9</mn><mi>σ</mi></math> to <math display=\"inline\"><mrow><mn>1.0</mn><mo>−</mo><mn>1.5</mn><mi>σ</mi></mrow></math>, and that between Planck plus supernovae and DESI from <math display=\"inline\"><mrow><mn>2.4</mn><mo>−</mo><mn>2.5</mn><mi>σ</mi></mrow></math> to <math display=\"inline\"><mrow><mn>1.7</mn><mo>−</mo><mn>2.1</mn><mi>σ</mi></mrow></math>. Combining Planck, DESI and supernovae, we find <math display=\"inline\"><mi mathvariant=\"normal\">Σ</mi><mo>=</mo><mo>-</mo><mn>0.24</mn><mo>±</mo><mn>0.09</mn></math> and <math display=\"inline\"><mi>ln</mi><mi>B</mi><mo>=</mo><mn>1.5</mn></math> relative to <math display=\"inline\"><mi mathvariant=\"normal\">Λ</mi><mi>CDM</mi></math>, a preference that vanishes when the strongest-coupling region is excluded and weakens with PR4 (<math display=\"inline\"><mi mathvariant=\"normal\">Σ</mi><mo>=</mo><mo>-</mo><mn>0.22</mn><mo>±</mo><mn>0.10</mn></math>, <math display=\"inline\"><mi>ln</mi><mi>B</mi><mo>=</mo><mn>0.9</mn></math>). The enhanced growth, however, raises the Planck-shear tension from <math display=\"inline\"><mn>1.6</mn><mi>σ</mi></math> to <math display=\"inline\"><mrow><mn>2.3</mn><mo>−</mo><mn>2.6</mn><mi>σ</mi></mrow></math>. With shear included, <math display=\"inline\"><mi mathvariant=\"normal\">Σ</mi><mo>=</mo><mo>-</mo><mn>0.01</mn><mo>±</mo><mn>0.07</mn></math> and <math display=\"inline\"><msub><mi>S</mi><mn>8</mn></msub><mo>=</mo><mn>0.815</mn><mo>±</mo><mn>0.022</mn></math>, while <math display=\"inline\"><mi>ln</mi><mi>B</mi><mo>=</mo><mo>-</mo><mn>1.4</mn></math> favors <math display=\"inline\"><mi mathvariant=\"normal\">Λ</mi><mi>CDM</mi></math>; PR4 leads to the same conclusion. <math display=\"inline\"><msub><mi>H</mi><mn>0</mn></msub></math> and the age of the Universe agree with <math display=\"inline\"><mi mathvariant=\"normal\">Λ</mi><mi>CDM</mi></math> for every data combination. Without shear, the favored coupling predicts half the <math display=\"inline\"><mi mathvariant=\"normal\">Λ</mi><mi>CDM</mi></math> integrated Sachs-Wolfe amplitude at <math display=\"inline\"><mi>z</mi><mo>=</mo><mn>0.5</mn></math> and an enhanced shear signal in the lowest tomographic bins. These signatures and the redshift distribution of cluster counts test the coupling independently of the amplitude of the fluctuations."
     },
     {
       "id": "2610.27209",
@@ -606,21 +607,6 @@
       "source": "inspirehep",
       "doi": "10.3389/fspas.2025.1659952",
       "abstract": "$\\mathbf{Introduction}$: QUBIC (the Q & U Bolometric Interferometer for Cosmology) is an international ground-based experiment designed to observe the polarization of the cosmic microwave background. It has been installed at a high-altitude site in Alto Chorrillos, Argentina (4,869 m above sea level). At this altitude, the cosmic ray flux is high, thus requiring an advanced algorithm for their detection and removal from raw data. Cosmic rays can leave two types of traces in the data: above and below the noise level. This article describes an algorithm for detecting the above-noise traces. $\\mathbf{Methods}$: An algorithm was developed for detecting cosmic ray events in the time-ordered data (TOD) of transition-edge sensor detectors (TES bolometers). Raw signals were pre-processed to obtain de-noised data. Events were searched by applying a threshold to isolate segments showing a rapid increase and subsequent exponential decay. The final goal is to fit each segment to extract the time scale of the candidate and verify the fit quality statistically. $\\mathbf{Results}$: The cosmic ray detection algorithm was applied to datasets acquired in Salta (Argentina) in 2022, during a testing campaign. So far, no candidates have been found after exploring different thresholds for initiating the cosmic ray search, along with various combinations of minimum points required for the sudden increase and exponential decay expected in the signal. $\\mathbf{Discussion}$: We select only high signal-to-noise regions to find the most energetic cosmic ray candidates matching the filters proposed in the method. The null result is not surprising since, for the energy range of cosmic muons of interest here (approximately [1,100] Gev), the expected energy deposited in our very thin bolometer membranes is small and produces a small signal with respect to the measured noise. However, this methodology could be applied to future longer campaigns to estimate, from the largest (and rare) cosmic ray energy depositions, the TES time constants."
-    },
-    {
-      "id": "10.1103/7j97-ttdd",
-      "authors": [
-        "Martín G. Richarte",
-        "Luiz Filipe Guimarães",
-        "Susana J. Landau",
-        "Matías Leizerovich"
-      ],
-      "title": "Energy exchange confined to the perturbations: The frozen dark sector confronted with Planck, DESI, supernovae and cosmic shear",
-      "journal": "Physical Review D",
-      "year": 2026,
-      "source": "orcid",
-      "topic_tags": [],
-      "doi": "10.1103/7j97-ttdd"
     },
     {
       "id": "10.1051/0004-6361/202555861",
